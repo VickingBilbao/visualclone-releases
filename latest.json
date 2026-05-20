@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Initial release. No update available yet.",
+  "pub_date": "2026-05-20T00:00:00Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "",
+      "url": ""
+    }
+  }
+}
